@@ -1,7 +1,10 @@
-.PHONY: up down logs test fmt run
+.PHONY: dev up down logs test integration fmt run
+
+dev: up
+	docker compose logs -f api
 
 up:
-	docker compose up --build -d
+	docker compose up --build -d --wait
 
 down:
 	docker compose down
@@ -17,3 +20,6 @@ fmt:
 
 run:
 	go run ./cmd/api
+
+integration:
+	go test -tags=integration -count=1 ./integration
