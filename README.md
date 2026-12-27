@@ -1,4 +1,4 @@
-# Link Go
+# link-go
 
 [![CI](https://github.com/codinomello/link-go/actions/workflows/ci.yml/badge.svg)](https://github.com/codinomello/link-go/actions/workflows/ci.yml)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/codinomello/link-go)](https://go.dev/dl/)
